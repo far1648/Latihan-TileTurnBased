@@ -369,8 +369,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 50}
+  m_AnchoredPosition: {x: 0, y: 14.4526}
+  m_SizeDelta: {x: 0, y: 323.4867}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &366508928
 MonoBehaviour:
@@ -392,7 +392,21 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Author: PARTY7 SIGMA'
+  m_text: '005 - Yam (Visual Artist)
+
+    017 - Marzan (Game Producer)
+
+    030 - Icak (Visual Artist)
+
+    031 - Mino (Game Designer, Audio Artist)
+
+    070 - Far (Programmer)
+
+    168 - Semi (Writer)
+
+    194 - Helen (Visual Artist)
+
+    202 - Keila (Visual Artist)'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 43af8070dc32ddf47800819c104386ca, type: 2}
   m_sharedMaterial: {fileID: -7936704764877708448, guid: 43af8070dc32ddf47800819c104386ca, type: 2}
@@ -427,7 +441,7 @@ MonoBehaviour:
   m_fontSizeMax: 72
   m_fontStyle: 1
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -458,7 +472,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: -61.897736, z: 0, w: 0}
+  m_margin: {x: 0, y: -0.8534774, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -760,7 +774,7 @@ RectTransform:
   m_GameObject: {fileID: 1609756470}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3.1745, y: 3.1745, z: 3.1745}
+  m_LocalScale: {x: 2.594646, y: 2.594646, z: 2.594646}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 307599640}
@@ -768,7 +782,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -168}
+  m_AnchoredPosition: {x: 0, y: -187}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1609756472

@@ -1,10 +1,13 @@
 fileFormatVersion: 2
-guid: b4e3ffda2812be043af84aa291004bfe
+guid: 57ba46e71be561d40ac07354253e1ad6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1407720688904678891
-    second: Battle_ Combat Prediction_Popup_Enemy_0
+      213: 8905464591964995772
+    second: Dialogue_Text Box_0
+  - first:
+      213: 8463971186710828265
+    second: Dialogue_Text Box_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -128,13 +131,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Battle_ Combat Prediction_Popup_Enemy_0
+      name: Dialogue_Text Box_0
       rect:
         serializedVersion: 2
-        x: 83
-        y: 108
-        width: 694
-        height: 185
+        x: 361
+        y: 318
+        width: 418
+        height: 103
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,8 +146,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5125edaed75c67ce0800000000000000
-      internalID: -1407720688904678891
+      spriteID: cb084ebfcd0969b70800000000000000
+      internalID: 8905464591964995772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dialogue_Text Box_1
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 42
+        width: 1206
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e45a0543f0167570800000000000000
+      internalID: 8463971186710828265
       vertices: []
       indices: 
       edges: []
@@ -163,7 +188,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Battle_ Combat Prediction_Popup_Enemy_0: -1407720688904678891
+      Dialogue_Text Box_0: 8905464591964995772
+      Dialogue_Text Box_1: 8463971186710828265
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

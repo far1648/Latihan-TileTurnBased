@@ -55,7 +55,7 @@ MonoBehaviour:
     portrait: {fileID: -8828040028221845382, guid: ab15dc8f60d02ef43808e0f7b1421fba, type: 3}
     Text: "\u201CHuh?\u201D"
   - Speaker: 
-    portrait: {fileID: 0}
+    portrait: {fileID: 4684634255308240008, guid: 79daac20612f4d846836176318ef6f1a, type: 3}
     Text: Junandar enter the scene
   - Speaker: Naja
     portrait: {fileID: -2753138198643579184, guid: d72b351b7450cb541be22e06a633c467, type: 3}

@@ -4,7 +4,8 @@ using UnityEngine;
 public class MenuManager : MonoBehaviour
 {
     public static MenuManager Instance;
-    [SerializeField] private GameObject selectedUnitObject, tileObject, tileUnitObject, gameOverObject;
+    [SerializeField] private GameObject selectedUnitObject, tileUnitObject, gameOverObject;
+    [SerializeField] private GameObject victoryObject, defeatObject, resetObject;
     [SerializeField] private TextMeshProUGUI tileUnitNameText, tileUnitHpText, tileUnitAttText;
 
     private Tile hoveredTile;
@@ -14,20 +15,25 @@ public class MenuManager : MonoBehaviour
         Instance = this;
     }
 
+    void Start()
+    {
+        victoryObject.SetActive(false);
+        
+        defeatObject.SetActive(false);
+    }
+
     public void ShowTileInfo(Tile tile)
     {
+        if (DialogManager.Instance.IsPlaying) return;
+        
         hoveredTile = tile;
 
         if (tile == null)
         {
-            tileObject.SetActive(false);
             tileUnitObject.SetActive(false);
             return;
         }
-
-        tileObject.GetComponentInChildren<TextMeshProUGUI>().text = tile.TileName;
-        tileObject.SetActive(true);
-
+        
         if (tile.OccupiedUnit)
         {
             var unit = tile.OccupiedUnit;
@@ -64,8 +70,16 @@ public class MenuManager : MonoBehaviour
 
     public void ShowGameOver(Faction winner)
     {
-        gameOverObject.GetComponentInChildren<TextMeshProUGUI>().text = 
-            winner == Faction.Hero ? "Tunggu 3 detik" : "Enemy Menang";
+        if (winner == Faction.Hero) 
+        {
+            victoryObject.SetActive(true);
+            resetObject.SetActive(false);
+        }
+        else if (winner == Faction.Enemy) 
+        {
+            defeatObject.SetActive(true);
+            resetObject.SetActive(true);
+        }
         gameOverObject.SetActive(true);
     }
 
